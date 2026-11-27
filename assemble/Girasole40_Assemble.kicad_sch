@@ -8930,7 +8930,7 @@
 				)
 			)
 		)
-		(property "Footprint" "isw-kbd:RP2040-Zero"
+		(property "Footprint" "Girasole40:RP2040-Zero-THT-FrontSMD"
 			(at 48.26 22.86 0)
 			(effects
 				(font
