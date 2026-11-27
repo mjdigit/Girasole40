@@ -3317,7 +3317,7 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SCL_MCU"
 		(shape input)
 		(at 43.18 57.15 270)
 		(fields_autoplaced yes)
@@ -3449,7 +3449,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SDA_MCU"
 		(shape input)
 		(at 45.72 57.15 270)
 		(fields_autoplaced yes)
@@ -10969,6 +10969,220 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Device:C")
+		(at 165.1000 24.1300 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "401b6e90-96fc-4f9f-a80b-4de99051cbaf")
+		(property "Reference" "C2"
+			(at 165.1000 16.5100 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 165.1000 19.0500 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 168.9100 23.1648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 165.1000 24.1300 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 165.1000 24.1300 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c960bc8f-3735-4deb-ae82-0743a1ab9023")
+		)
+		(pin "2"
+			(uuid "27f01bb8-6184-4f72-bc72-03358c893c3f")
+		)
+		(instances
+			(project ""
+				(path "/9ed34481-f64a-41f7-ba25-41be16308c74"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 161.2900 24.1300) (xy 156.2100 24.1300)) (stroke (width 0) (type default)) (uuid "c36d2b9f-a9be-430a-996a-87698c8a5604"))
+	(global_label "3V3" (shape passive) (at 156.2100 24.1300 0) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6e76eb6-2a8b-446d-9759-97c309b248f7"))
+	(wire (pts (xy 168.9100 24.1300) (xy 173.9900 24.1300)) (stroke (width 0) (type default)) (uuid "e7f0444e-b60b-4eba-b7b4-3ec8ffacaf08"))
+	(global_label "GND" (shape passive) (at 173.9900 24.1300 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "54c1b095-6ec0-4258-8bf9-910c4d34848f"))
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1000 35.5600 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ed93acf4-4ec9-4fc7-90bd-263e7d301b57")
+		(property "Reference" "R3"
+			(at 165.1000 29.2100 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 165.1000 31.7500 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 165.1000 37.3380 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 165.1000 35.5600 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 165.1000 35.5600 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "be1bf7b9-e093-4f8d-984b-4dd17a682e73")
+		)
+		(pin "2"
+			(uuid "e2ecb7d2-fb69-4384-8bc4-b4ace6aa52e8")
+		)
+		(instances
+			(project ""
+				(path "/9ed34481-f64a-41f7-ba25-41be16308c74"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 161.2900 35.5600) (xy 156.2100 35.5600)) (stroke (width 0) (type default)) (uuid "688f7961-ec54-417a-845b-010f2605ba1b"))
+	(global_label "SCL_MCU" (shape passive) (at 156.2100 35.5600 0) (effects (font (size 1.27 1.27)) (justify right)) (uuid "614ded96-c9b3-4d58-876e-0b4074467759"))
+	(wire (pts (xy 168.9100 35.5600) (xy 173.9900 35.5600)) (stroke (width 0) (type default)) (uuid "ffb83f7f-8350-4a86-b3bb-9933ce3b1221"))
+	(global_label "SCL" (shape passive) (at 173.9900 35.5600 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a0ede904-ebe3-4b8f-a57c-6b766418b19d"))
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1000 45.7200 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f902da36-cd95-4cf2-9ba5-8e436bcf4639")
+		(property "Reference" "R4"
+			(at 165.1000 39.3700 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 165.1000 41.9100 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 165.1000 47.4980 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 165.1000 45.7200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 165.1000 45.7200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81a41cd0-f640-401f-91eb-c5d18dce79ac")
+		)
+		(pin "2"
+			(uuid "279bc671-2017-4778-8d49-06d14f29090d")
+		)
+		(instances
+			(project ""
+				(path "/9ed34481-f64a-41f7-ba25-41be16308c74"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 161.2900 45.7200) (xy 156.2100 45.7200)) (stroke (width 0) (type default)) (uuid "4df2fef3-3607-45dc-ac01-7bc631863bf7"))
+	(global_label "SDA_MCU" (shape passive) (at 156.2100 45.7200 0) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f9a8b24b-b75b-44b6-bc49-bbc7d8e50742"))
+	(wire (pts (xy 168.9100 45.7200) (xy 173.9900 45.7200)) (stroke (width 0) (type default)) (uuid "14a95a79-106c-41d1-829a-5c6ef2e12044"))
+	(global_label "SDA" (shape passive) (at 173.9900 45.7200 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d50b2b99-7280-4ae9-8d49-bd706fa9fd51"))
 	(sheet_instances
 		(path "/"
 			(page "1")
