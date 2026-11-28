@@ -601,6 +601,13 @@
 		(at 143.5 66.8625 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "16ce8c5a-8fd3-4fbc-abdc-13dcc4288a2f")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "C2"
 			(at 0 1.43 180)
 			(layer "B.SilkS")
@@ -837,6 +844,13 @@
 		(at 165.41 49.3 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
+		(property "LCSC Part #" "C21189"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9488f4c9-dd6d-445f-95b7-2b16685d4f4a")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "R3"
 			(at 2.2 0 0)
 			(layer "B.SilkS")
@@ -1089,6 +1103,13 @@
 		(at 162.87 49.3 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
+		(property "LCSC Part #" "C21189"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d2ec3daf-ae38-4c94-a19b-d86ed78d1841")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "R4"
 			(at 2.2 0 0)
 			(layer "B.SilkS")
@@ -1402,12 +1423,19 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "01a057e9-4136-4718-ade1-49be0a305236")
 		(at 125.04375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a3f7c991-07bc-459e-a9b9-6f61fe7e4665")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D16"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -1420,7 +1448,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1487,86 +1515,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4dde9f6b-b5bd-4e06-aad8-d384a979d549")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bd159928-2743-4381-945d-b604be8db359")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a0f77292-2d7d-415f-99cb-1072de446d79")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c1448e15-b1d4-4671-8f9f-9a1626ed8fa9")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "66ae9f7c-3bd6-496f-bc64-cdf0f2fefffb")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "548d0be9-7b8e-44ab-b84a-8e69121a507c")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "470e8903-6d8a-496c-bfb1-a4ccc6bdfc48")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2eb0088d-3fd0-4da4-88c7-f75a34f85c76")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "d6265908-effd-4fae-8373-c525b20d611c"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "5c8fd2ed-9e83-48f5-9675-da397408a164"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "92a19ca5-ca2e-4c7c-bce8-c6caebbc5bb4"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -1578,19 +1537,21 @@
 			(pintype "passive")
 			(uuid "ffc1d6ad-372d-41d3-a22d-ba74b06a8278")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "af054108-56de-4292-ba8e-eb8ece7f4e6f")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 22 "Net-(D16-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -1608,24 +1569,25 @@
 			(uuid "2b0565aa-00a9-4d7a-ab24-418b8bb2ecc8")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "1508aa66-d168-4fbe-ab4c-48406b753b41")
 		(at 113.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "024c8782-d574-466c-a403-bc006c1afe2c")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D18"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -1638,7 +1600,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1705,86 +1667,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b3c0202a-6748-453e-8533-6cff0ceefa9e")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8d5aa17c-4555-4628-81ec-5246fd9528ed")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e067d8d6-7e6d-4448-a728-010a2a0f9d3d")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0a1ffc67-dcc1-4f6a-9fcb-3df5fb0995fa")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "814f14de-69eb-47fe-a923-bd89be915d38")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e832c15f-8a7d-4d61-b90c-78f80661e457")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cf147475-4127-4810-ae4f-b4d1d9ec67b6")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4255f02f-e2fd-4116-b815-23ae3590dcc9")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "1d9f52ca-e3a5-4f7e-82ac-41b424079ee7"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "29693807-b1f9-489e-aba4-a1f394057941"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "bd13bc17-bb7d-4803-85c3-751ea8650c5a"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -1796,19 +1689,21 @@
 			(pintype "passive")
 			(uuid "7193c1e0-e27d-4f2a-8cbd-887116ab420a")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "6aefa817-f813-4673-ad2b-bda5832b65d6")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 24 "Net-(D18-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -1826,24 +1721,25 @@
 			(uuid "77921087-652e-4e20-8ebf-f2811e950f79")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "1979a866-4652-4f27-b35e-06390ec4dfa3")
 		(at 275.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "da3ea464-61cb-44a4-acba-5e049596199b")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D39"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -1856,7 +1752,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1923,86 +1819,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "833ee5f8-7c9c-44d1-b97e-5fd3151e8dee")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "75dbe147-81c6-4ec8-a40e-875c4f8267c0")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9532d18e-d33e-4475-8a7c-4dfafca3386f")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f7fc139e-dac6-4cca-8106-71498afc7914")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3c40407e-d207-403b-8c0a-f8e917af57c0")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9c262f75-7289-454e-ac4d-96b36733e905")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a4a6ae50-bd72-4038-a110-dd64ce1b372f")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bb4048d9-8cb1-4243-bf41-6be462ee4d64")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "aa57c513-0e97-45a8-913f-f5a3906f8bc0"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "fe86e051-4fe1-4b58-bcfc-12ae5a40b12e"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "b7f94ebe-4486-41da-ad29-209a76eb0c19"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -2014,19 +1841,21 @@
 			(pintype "passive")
 			(uuid "557338cf-2780-4cc9-993c-c8f9005866ae")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "1450b263-d52c-4396-8b5b-c849258239ba")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 44 "Net-(D39-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -2044,24 +1873,25 @@
 			(uuid "1af8ebea-90d7-448f-a337-5cfa202856cb")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "1bfa1bf6-a441-45fa-8d46-b8586e7a6714")
 		(at 275.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4a9ba4a0-4324-4712-a6f9-d9e4d8d58385")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D38"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -2074,7 +1904,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2141,86 +1971,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e397dbfc-8a2f-4961-9ef7-199138b1ce5e")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "de5579ab-21c4-4e3c-b678-1d7067487b8c")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "68958318-6757-4927-a8e6-54b0937a8a85")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "afb8d434-6979-4980-8987-5b0fdf86b43c")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0f8d50ac-d9fd-4747-8f82-97e63c87c936")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "59d27b10-ed96-4250-af70-f1ffd0423fc4")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bb5dd807-7458-41eb-8a25-aca2a46e785d")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6ff7b227-c851-4abf-9281-08e5e8c97a0d")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "14856086-ee0f-4a43-8dd6-1808889f6c6c"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "5707cbec-abdd-4a48-a171-0a86a4d98f94"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "132a7278-6876-4a69-99d0-2016992f07ea"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -2232,19 +1993,21 @@
 			(pintype "passive")
 			(uuid "0313f1f1-6e69-47cd-a5a0-6c7c85621115")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "2128616a-7834-4520-8171-f43c41a05498")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 43 "Net-(D38-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -2262,24 +2025,25 @@
 			(uuid "1ba47621-a6e6-41fa-a29f-b88db5ab017b")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "22fdae47-746b-4f12-b931-6c2390600681")
 		(at 37.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "faf41716-2dbd-4399-9ed5-f053aa9fa5df")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D3"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -2292,7 +2056,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2359,86 +2123,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "59bb7c72-fda1-4c90-b723-2ac484ddf328")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2738d48c-f242-4f55-a199-30dae691aa87")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "20354f3f-1663-4f4e-b937-840b0465f3ef")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0e73fb80-b95a-4579-aff9-73df6de28ce5")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "977cae37-f7cd-4056-a8a2-23ffbc159434")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7bcda63a-c550-40fd-88b4-7c9a9b9b49f7")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2d150c89-4ad3-4125-9a9f-c280341cb089")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f15f39e1-247b-4d2f-86fe-51d3d8d04bb7")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "9ab7767d-2c8e-4155-be05-61e2417b9d1e"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "f24a309a-577c-46af-8598-71d4846f9549"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "a69d15c1-1734-43fc-805e-c033a16327f5"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -2450,19 +2145,21 @@
 			(pintype "passive")
 			(uuid "c20b361b-1806-47fe-9f0b-fe8a96468dee")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "91f89f44-b4ed-4757-b274-c315ae63a8bb")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 7 "Net-(D3-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -2480,24 +2177,25 @@
 			(uuid "d597b74c-f5f3-44ea-9903-747992614bc4")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "24d72da5-18b3-46cc-b8e6-997c9624616d")
 		(at 37.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76012bcb-dcfb-44fa-97ed-1550bac00342")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D2"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -2510,7 +2208,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2577,86 +2275,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "963cfddc-b111-4156-b84f-003606d6faf5")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "61797cbf-7171-4fad-8d1c-41ee2ae09411")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2699970d-7c70-4bec-b3bf-36d54c596ab5")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c315b333-07d3-4068-94d4-3f2fd97fcf55")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e68d7009-e382-445d-89f8-946bf6113fb7")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bc706d7f-0acb-49f6-975f-7267f17a67ce")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "18908448-8546-425f-bd26-f9d22307c019")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "09b08b49-3761-46d4-bb70-68b4d1c26bee")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "879655a2-829d-47a3-b41c-c606f6e8dc49"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "d1009f0d-7e12-4a15-8a9f-6fda21f173c5"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "a5a7096e-86e0-4d15-a201-27124ffd53a2"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -2668,19 +2297,21 @@
 			(pintype "passive")
 			(uuid "6c73b5d8-487b-429f-bb05-c6a6933fb840")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "dc6b8363-06cc-43d1-b366-0f5c7407d4d9")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 5 "Net-(D2-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -2698,24 +2329,25 @@
 			(uuid "da5e5957-ba02-4028-aec1-cd39480cec32")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "2a1bfa2e-612b-415a-931e-a25288bebd58")
 		(at 256.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3ccb96c2-0059-4dd6-88c2-df2cfc0c48b0")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D36"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -2728,7 +2360,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2795,86 +2427,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7dbac72a-b2c3-4b23-9ed2-6331b1f1e93b")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cd910fe2-7199-40c9-9d4b-3943d2ef9e13")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e4da0a76-64b6-4d13-9945-9e90b6f5969c")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c04e3abf-dfac-495c-934b-77414bf4f8d0")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9c7f3e9c-6232-4a91-abfd-9a04e63929c9")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cd92d9d4-7ef0-40d7-b369-eefa502979ef")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fc8292b2-0be0-4e76-baf6-511b7d0555de")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3863568c-7e9c-4be9-bd57-c49d3209df16")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "734f6c2b-6a32-469a-92f3-14d8c25383e4"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "67948270-0638-4762-8a75-2f4541419b5a"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "02b2a107-5efd-419e-955f-539261d5fee6"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -2886,19 +2449,21 @@
 			(pintype "passive")
 			(uuid "420333cd-20fd-4e01-964f-4edb932ad490")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "7936440b-06fb-4671-9e64-811beca5c015")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 41 "Net-(D36-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -2916,24 +2481,25 @@
 			(uuid "e751d202-8693-48c8-804d-695bda1be14c")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "2b747b54-48a3-42ee-ba43-e8b805f26fb2")
 		(at 37.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d5945346-d6c8-48d8-af65-7d92e7c34c87")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D1"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -2946,7 +2512,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3013,86 +2579,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4f2555f6-7406-4ff4-a975-4d30a6bbdde2")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3399991f-2157-4360-a27a-09389d456084")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5113755c-e291-41c7-96d5-b32800ba6f5b")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0da0e7b3-60b6-4f80-9f75-4a521e4ab0a3")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cc6d0854-b2d5-48e5-aa6f-80ec4ba7801b")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ec05ceb0-063b-4ada-9b15-e81673448447")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7df8aa9f-701e-4ee6-a9dc-8ec44d0b76c2")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e99a7c5f-9d60-46cc-931f-bc2ba72e61f1")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "25013e9f-5b60-4bec-865b-24f96e8945b6"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "0c8882a8-7020-454e-8826-da8c5e26b0cd"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "dac88d83-9d2c-4e65-b93a-4955bf016e35"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -3104,19 +2601,21 @@
 			(pintype "passive")
 			(uuid "4c01212b-7e08-4624-ac86-7a20f04fb36b")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "24d0cf11-b782-4634-96f7-27fe56799ef1")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 4 "Net-(D1-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -3134,24 +2633,25 @@
 			(uuid "72cfffa3-1dcc-4d55-a858-5550bf534bb8")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "32d8d26d-2803-4385-80e0-b48282766aa2")
 		(at 75.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c8fef734-5eeb-47dd-b478-2758e7c9259d")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D9"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -3164,7 +2664,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3231,86 +2731,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ddaf41a1-45d6-4888-abf3-ef2c7ff28abc")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e702ff1b-1b80-4d7e-8a42-d0c69f3c01cb")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "10e795c8-f568-4185-808d-1e704040a8ea")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8f2fa087-8eb5-4625-bfce-380a66aa155e")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cdf5b246-f4f2-4987-b0fb-87a2fd9d568a")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "367aa761-7830-4951-8f21-7f4b82018972")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6ea378fb-5bfa-4de2-b566-20ef8966a52a")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "66cfdd91-3b1e-45b0-bf5f-d34af9520f3f")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "b78b217a-20a2-4352-9e76-2dcbb9607220"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "375ac1b3-f273-47ca-8994-305359955e54"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "7622c9b4-72e2-4105-bf6a-55256c28ff72"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -3322,19 +2753,21 @@
 			(pintype "passive")
 			(uuid "78ff5164-5957-4412-9bc1-45f17b1564b1")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "bfb4b576-f183-43d8-bd41-7d1c68e4ebca")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 15 "Net-(D9-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -3352,24 +2785,25 @@
 			(uuid "2b519b87-f272-45b3-b27f-f9c135e48284")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "355325fa-4bb3-4ef0-b458-4fe119e5f937")
 		(at 75.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "75abed9f-58eb-42cb-a6fa-4ae1ba3d59f5")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D10"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -3382,7 +2816,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3449,86 +2883,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4a843510-4c89-4838-af79-8672b856e6ea")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a5156b0d-bc81-49bd-bf46-fd007e28dbeb")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b9311a7b-2bd8-4303-a201-6ab7b30758a7")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9497b9fd-7741-4129-b802-d8984d7164b7")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c6fc7027-c6a4-4ceb-bcc7-a2da2f5761df")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2e3ec68b-7d59-4580-bcb0-831970facf3d")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3ab20ae3-3acb-4f0f-ba08-d89f63a79a12")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "863c8a4f-33e2-4348-bc3e-52ab446d43da")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "4ba27933-1621-490d-b4d0-5de00e576f20"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "c8df02b0-bc11-4dea-ab3a-66d89d5e6a7e"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "7a05adc9-e918-4bdc-8c6e-9284d83e1f1b"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -3540,19 +2905,21 @@
 			(pintype "passive")
 			(uuid "431059d3-6f46-4473-8ec3-b2ce10890a8b")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "4483f3e9-05e8-4198-9e0b-90be34fb8d98")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 16 "Net-(D10-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -3570,16 +2937,10 @@
 			(uuid "744f9bb2-78b5-4a7c-86dc-f889ea3ade30")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "isw-kbd:M2_ScrewHole"
@@ -3657,12 +3018,19 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "4416a874-ce90-45a0-b464-b2d675c657b8")
 		(at 101.54375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0675e1b3-dc32-4102-abf8-14e9bcfc74cc")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D12"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -3675,7 +3043,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3742,86 +3110,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "baa9ca7d-5249-4880-84c2-05bd1f756ab2")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "69065a88-1f4a-4cff-b428-ad381809dbfe")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bd61bd5c-dc5f-4d84-8e20-8fbbd78df30b")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "da26f43f-3037-47fb-90fe-c21cdc89591e")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "220773d6-b4f3-4a35-bd33-25ea9ff2e72f")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e3f3556b-0262-4b63-8b13-6d2f6f06e31d")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cf4ad2f8-b83c-4660-85c8-616f950aeb03")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6145a017-9aec-4c75-af83-ec398cda4638")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "77efc441-76d5-47df-bf14-8fbf865e461e"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "d326c123-6a69-465e-ba6a-885b0f67d461"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "9fe184cb-1621-4b99-a8b2-a3c6e43985fb"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -3833,19 +3132,21 @@
 			(pintype "passive")
 			(uuid "ca11c38c-c093-485e-82f5-a3715e5beba5")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "92afce07-48f6-456a-a11b-1954dbfc04f1")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 18 "Net-(D12-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -3863,24 +3164,25 @@
 			(uuid "bb5ff059-f2ee-490d-9e92-a65b9b23d0b1")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "4e383072-011e-4b6e-bb77-e825bbae81a2")
 		(at 256.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bb2a4bb6-f607-4789-9132-00fe67d8176d")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D35"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -3893,7 +3195,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3960,86 +3262,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e8b6d4f5-674b-4c61-addf-c4f6d9a61b3b")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f937ffa2-3df0-41d9-9d43-4548c5a8b7be")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "43d46cab-a784-48b1-8fd3-1901718d3519")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ee1a8dcc-6e8d-472b-819d-246a19f96fe8")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "dbc23c44-1cf3-43ec-bf4b-e6481e8c31fc")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "61185435-fada-4def-9228-0273577154b0")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "aad22f9f-88ec-4dd8-92b2-41ce79e6c96c")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "030e3548-1d24-4541-80e1-623d42fee309")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "faa19702-0b48-47e7-ad4f-02053d143a27"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "07c99307-41de-4149-b932-68a17b880170"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "b09a3aa2-25ad-46e7-83f6-3fd0c92df8e9"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -4051,19 +3284,21 @@
 			(pintype "passive")
 			(uuid "67b11f96-0fde-4fdc-81ca-06fa94a11137")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "c2e7b3d0-daaf-4872-a03c-e981ae2aff63")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 40 "Net-(D35-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -4081,24 +3316,25 @@
 			(uuid "b207e37d-11be-482d-81f6-a57ce233cf7f")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "55e39db3-5a29-4d3b-a670-78e2010aeb4b")
 		(at 232.54375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "96528f31-7c19-43b9-a329-45d684741f33")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D37"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -4111,7 +3347,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4178,86 +3414,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "99b441f2-bf77-4326-9451-0dd330746dc5")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e8496c40-afbe-4d36-bd8d-246e7ed68def")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8789209a-5a66-4c30-86e7-18acf3a31e2e")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d66a88fe-b7d7-49e1-979d-71ed604f6302")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fcc2af0e-c235-4063-842a-b13699415e9d")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3157ade4-1cfb-42d9-a35a-bd0f210a92b8")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1ee9d9a3-737c-4b08-99cb-1562677b08c3")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7ac1d91f-c947-4ddb-b60d-c457ba341557")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "2d8642d0-b1af-4deb-b799-28470ee2e36e"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "f09316a1-8e4b-4d90-88f2-1418f867d1d1"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "edb1a61a-ee28-4cec-8464-2bdd2bd09e12"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -4269,19 +3436,21 @@
 			(pintype "passive")
 			(uuid "f5b65077-01bd-46d2-9ba8-9ac800d790e5")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "bc77756f-5035-433d-ab44-c7b943a27206")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 42 "Net-(D37-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -4299,24 +3468,25 @@
 			(uuid "a62ca836-85d7-44f1-a751-b8e7808bdc1c")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "584bd80c-0c78-492f-8f12-2cc81883d0ca")
 		(at 80.04375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "95d16e88-44ff-474d-8cf0-c1ef6dd47c0e")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D8"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -4329,7 +3499,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4396,86 +3566,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b372b7f6-ddf1-4f09-a419-efe65333c174")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "085dff43-0c92-496d-ba73-27409aa34288")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "96ad4b69-676f-4537-b6fe-63029dd21999")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6989e68f-8751-43f5-9934-30c25276c6bf")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b775efcc-bf44-4817-8dc6-e51b577627d2")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6827fe48-1786-4575-bdd1-b9e6e46508ec")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "706ed381-9933-48bd-b2bb-7370e0f03d78")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d66f89f3-04bc-435d-b516-071b6ea6a724")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "ca4b9e73-8d04-4989-9207-9d50fa232861"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "8cf6f4e3-b00f-4895-bce0-f6d8f4056e74"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "0e49ccf8-b5aa-4daa-99e5-1bfb126bbf85"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -4487,19 +3588,21 @@
 			(pintype "passive")
 			(uuid "1b28d353-ae37-4e63-929e-e88d50563cb0")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "97bbbe80-1688-487a-9c90-6f2732d1fe03")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 14 "Net-(D8-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -4517,24 +3620,25 @@
 			(uuid "6487cb0d-270b-4a9b-b6d9-9150fd488b26")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "65f3ab8c-1f2a-4ffb-8a84-091cd9678bcd")
 		(at 199.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a3776373-4b32-4bce-9f0d-94555be2eed0")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D24"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -4547,7 +3651,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4614,86 +3718,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "50e99686-7977-47b7-953a-4d5d4e37c67f")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "156ee729-775d-4866-980e-e483ea61f8dc")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "167c6291-4eb3-4da5-bbee-6d78ed3996ab")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6ec8325e-04a0-4e01-92f8-e0a71504223d")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "abab7c1e-7ad6-4282-9382-58c5b8ae4b7d")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2b2620da-c947-41bc-bc32-2d1e3f00b56f")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5ec25440-6470-41e9-aae2-8c12f1b1b89d")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4851ea2b-d357-4c6d-8bf6-865f3d3501de")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "0947bc84-05cb-445d-9f23-7030dead35c9"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "c73aaf87-19ce-4e0c-9d4a-b688be1e6952"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "05ebbf4e-d287-4bc4-a95b-3afb1f9d09dc"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -4705,19 +3740,21 @@
 			(pintype "passive")
 			(uuid "acca9caa-f8ef-4510-b7b9-312448860c6b")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "74532ff9-bb11-465b-81c4-7707d0b47048")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 29 "Net-(D24-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -4735,24 +3772,25 @@
 			(uuid "77068d4b-c804-4e55-bcc9-49fa039becc1")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "689c81ed-2f38-4683-a13f-6edc48fe9dda")
 		(at 218.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "829bdf7d-9a31-4c80-a633-5d0e6275664b")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D26"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -4765,7 +3803,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4832,86 +3870,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a328507f-7e11-40e4-bbc7-8b5b721299ea")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "23e61fb3-57fb-4571-b34b-713b8d270b58")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "23f79053-1604-4089-b3c2-1b7333529638")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b8bfb781-5598-4ab7-81cc-09bffd62f8f9")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ab19b3d4-881e-45be-92b2-36142d3db330")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "db58f1b5-e163-450d-953f-418b0430b173")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ebbbc1ed-e8a3-4ce1-9306-b3f1b68af7ee")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f9e5c30d-4465-4421-adeb-ce73652fa687")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "238ed5e3-f918-4830-a3f2-052778e60975"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "431b6851-6e7f-40c5-823a-efa25b7a43e1"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "825a0ab6-0f4e-467f-968e-09553bd792c4"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -4923,19 +3892,21 @@
 			(pintype "passive")
 			(uuid "e7ed0e71-2b1f-4132-89e3-23c2ca413f65")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "12a955d6-8f38-4b3b-8a59-ab69b16799d6")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 31 "Net-(D26-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -4953,24 +3924,25 @@
 			(uuid "419a0d0a-bfeb-4056-be9c-27ad93ac5389")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "70092590-f07e-445c-8c08-dfc6c4360bb0")
 		(at 218.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "60540e15-326e-4407-a974-15e1e6e71b52")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D27"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -4983,7 +3955,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5050,86 +4022,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "23431cb2-ab6d-42e5-97ab-93258a66e0b5")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e4b8c395-dbb8-4409-9722-798f032b1dba")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e2645fc1-e98c-43a5-9560-11ff43d7b2f3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3a6c68c1-0a47-4468-86a1-a04d8fb33ffe")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "041c5981-817e-4322-bfb4-4e4ba9799434")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b8d39b19-074b-46ca-b3fc-c8bc26d30390")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cd56909a-5c1c-4573-af50-a6c2d0cc008b")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fadd14b5-73cc-4d51-bd19-2d484aab03fd")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "bae5ac2a-308e-4caa-b09f-21f18c762294"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "c52dcef0-9ee0-42e4-a5b2-1083a3c27d4a"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "a03a1f56-33f8-4551-9a71-7e888729f9dd"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -5141,19 +4044,21 @@
 			(pintype "passive")
 			(uuid "373d936d-3b90-49e5-922c-c63624ea874f")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "3d2859e9-93b6-4e13-8120-e705c18ed972")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 32 "Net-(D27-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -5171,24 +4076,25 @@
 			(uuid "87490213-3b3c-449b-be83-c9f7e53fc740")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "71125b6a-5a4c-45b9-9d17-17275de0d63f")
 		(at 237.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "52898d66-3dd7-4607-bc7d-35b182407aff")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D30"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -5201,7 +4107,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5268,86 +4174,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cc2c43f3-0fc6-49ee-b16c-0e2c8950a4cb")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2a1168e7-6799-45b4-b1b6-8bcbefb06112")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5b309a39-b629-4a2f-966d-0db3a170c651")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4e16aa6c-f4ed-4660-9547-2ef50f31de75")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "527e9002-6bee-4b1f-ba66-0e71d4179b83")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d798c25a-0c4a-4a97-9cf7-2a2a903df195")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1843bcef-7f0e-4892-8ddc-7722b87ce748")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "af54f372-6d7f-4b76-9550-e765e1b11e76")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "ccaa0e68-af74-459d-b1db-28793dbf69db"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "cbd16ae0-42ad-4074-86d5-a7da8fd313b4"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "584b8553-9b70-4dd4-8486-8276583bfd15"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -5359,19 +4196,21 @@
 			(pintype "passive")
 			(uuid "229e56d4-b0d4-4b2a-ac70-51dd41efcef0")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "0326c2d3-eefd-42bd-8852-9ff313c3497c")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 35 "Net-(D30-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -5389,24 +4228,25 @@
 			(uuid "d5d256c4-a944-4117-8357-823fd06eedeb")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "743fde38-d0e7-4b37-b1f0-4c0a205b021c")
 		(at 56.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e778de0-2728-443d-b26a-74e664dd81ee")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D5"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -5419,7 +4259,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5486,86 +4326,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b4ab520d-4bd3-45d3-8478-5bccc668bc95")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9bc5ff33-49f8-47f6-9b67-b91bfa9fc643")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ea5e0552-ee0f-4048-9f8c-70690e0a47ea")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "62e602d9-3223-4c64-aaa4-b0c96f1dec16")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b1dbd850-c3b2-40db-ac89-bf49b6b1cb66")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1a8e4ac2-001d-455e-af15-c9b766cd6f95")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "722102aa-65cd-45e3-a2e9-dfdc9cb07e21")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "db4c9d6c-0cb8-40ac-897e-07c26640d9e5")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "00648eaa-90b4-413c-bea4-3f6d1c029ef8"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "a65119b0-e77b-4210-b596-46e74f133d6f"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "fc8d0392-36c1-4000-9804-c984c7c7bb55"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -5577,19 +4348,21 @@
 			(pintype "passive")
 			(uuid "6757a5e7-f1c7-4679-af3b-0f29b9fe0839")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "320c00f9-518e-4d7a-a3b4-b0f78b711c8d")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 11 "Net-(D5-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -5607,24 +4380,25 @@
 			(uuid "90dd4aa3-237f-4c22-8c0a-bb49eb4f1e07")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "7587fb98-bedc-4de4-baa6-c9de135538c8")
 		(at 58.54375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5a0f4a2e-f8ca-4afe-b942-c0ccc9771e0a")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D4"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -5637,7 +4411,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5704,86 +4478,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "96abc533-cc4d-4695-8db4-435f6bbdb747")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ff813c87-6a1d-4abc-888f-5c3d90a27ab3")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "67d1c376-dd29-4ee4-bb9c-4b5fcaa0b09e")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b765c251-bde6-4c7a-a280-25548ab69e69")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "40f189b3-1ed8-4bb4-b036-4a149b102151")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2df8c661-02e7-4c6a-ade7-aec67cf8de84")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c6e8f628-9182-4bea-962c-5c714d021121")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6eb3e879-2201-481d-ab99-a03ceb0bb1d3")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "4ce956b1-0bd2-413a-8b2c-b187e007329c"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "003a7efd-94be-43fe-b971-f8066820ef8d"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "607e2aff-e6b1-4a0f-80e9-fd30d283884a"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -5795,19 +4500,21 @@
 			(pintype "passive")
 			(uuid "22b2682a-f3de-4143-9903-c9b6a681b88e")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "f0e3c4f7-de26-4151-a5b8-76d965e8a653")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 10 "Net-(D4-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -5825,16 +4532,10 @@
 			(uuid "f4ceb79a-ec53-42da-a74a-cc3ab2150436")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "isw-kbd:M2_SpacerHole"
@@ -5901,12 +4602,19 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "7ea74b3e-c576-4c0c-83a6-cc0856ce798a")
 		(at 113.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c33a0e00-9784-4198-9935-b548f05ce651")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D19"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -5919,7 +4627,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5986,86 +4694,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "270ebc7c-f2c2-447f-8e32-afdad4dfa217")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b77a832a-79c9-4665-8569-c8586cac1468")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "519b7124-4a60-4edc-a373-438c7479f977")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a16bdd72-c7c0-48bd-8242-6bfbda73b84b")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d1319972-395b-462c-9d6f-2cb96fe3858f")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6ba5aabb-1879-451f-9421-7fa098f2e4e3")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b4232c69-9c12-4bbf-823a-d73d9583abc5")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "65cf5856-3f74-4feb-b4c9-8802888c84f6")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "591f4db3-e322-4314-96de-bc68bcc48361"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "1c0c4388-1734-4bc3-b7b2-2600c1f11f27"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "d7a6f108-4068-4c11-ab9a-a147945af6e2"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -6077,19 +4716,21 @@
 			(pintype "passive")
 			(uuid "8bebb07d-6640-4d16-8420-562bdee1a9cd")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "b1bede96-2e3f-496a-b9cc-1c771d2996a8")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 25 "Net-(D19-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -6107,24 +4748,25 @@
 			(uuid "bbc1f628-2329-482f-8df6-d0a2f4d320b4")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "95c20f9d-cc82-455c-9b2b-5659b906447e")
 		(at 75.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "369f6113-9966-4489-accf-15c036ef5690")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D11"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -6137,7 +4779,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6204,86 +4846,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "10438e40-bd1f-40bb-b9e7-b4cd51e5de41")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "65a5dc6a-e8af-426c-9f51-5037a70f89c3")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ecd1bc16-8384-45e0-84c5-e71dcad1d772")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2d0a632b-5d5c-4cef-9c93-7a9a9bddbe8d")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0577cc69-2a9f-4b22-a187-3bd7e2039b6b")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b7fc3bf5-b289-40ae-981d-04aa35b55320")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5a056f3b-89c1-43bd-8020-8470af36f4b9")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4f05454a-d769-4440-a890-b74dd41d0488")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "7801b3ec-3e14-40d3-b808-abc36e1dde22"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "5b2324db-0482-410d-956c-288b97945a0a"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "5e2b554d-c791-476d-b8aa-fd4e6d81246b"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -6295,19 +4868,21 @@
 			(pintype "passive")
 			(uuid "ecc8136e-cf0b-4518-9eec-017920b863e7")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "bf2a7e35-c902-4dc7-bb2b-b4c5f97a9c44")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 17 "Net-(D11-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -6325,24 +4900,25 @@
 			(uuid "911e2f17-bcd1-42ae-b106-09f19c4c7cc2")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "992a1e7c-d623-44f9-8fd2-05ba565d3d62")
 		(at 237.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a358b50b-96bc-42de-ae59-ac2b1b2ee4fe")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D32"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -6355,7 +4931,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6422,86 +4998,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b0f106da-605f-45e8-853c-9b8ca82bf079")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "97ce0569-bee5-4b8a-904a-12e265ee53cc")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f493ad58-82df-4778-b80a-a43de43b5a11")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "88ac6655-2bd4-4567-9918-1236c40f7038")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8edc187d-2a26-4112-b698-f2f094540a0d")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5de26e54-08b1-43c9-acb2-01fe2c459d2e")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f4076fb2-1315-4dbf-ab61-a108c1fa2ac0")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8224a6ee-86a1-4f18-bcea-f942fcd9533e")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "fcbd1530-9d02-401a-be2f-b37a673c6d1f"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "2fce58f8-addc-4d5e-8c28-fded9ffb5e68"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "9d1f2519-c14b-4aae-8885-4954c25dab6b"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -6513,19 +5020,21 @@
 			(pintype "passive")
 			(uuid "c3aab0bf-2eb4-47b7-a0d8-7c52c339bcf6")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "9f906d26-d289-4542-a05e-4fd82f18db35")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 37 "Net-(D32-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -6543,24 +5052,25 @@
 			(uuid "61f58501-3d61-4cf8-90e9-2d9710139b00")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "9aa309fd-153a-48ad-a1d8-ae6d64d5b9ec")
 		(at 256.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "13c76b04-72fe-4c02-99a9-6df9acdb5b94")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D34"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -6573,7 +5083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6640,86 +5150,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f423ce5d-1abe-4bd0-aa2a-61a07da9bc3d")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b975c2fd-6d3c-42de-9206-1ddf134fb5f7")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "713cd825-8329-4bc5-b280-006088891d8c")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4e793bc3-69e8-48e0-91a8-5d7c26035ded")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6aaf5467-218c-4c70-8c6b-209ea4d7550d")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "070fd40b-26a8-4e45-b8a7-1dc1e689fa8a")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8873eb65-18ac-49ae-8cb7-87b22106722c")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a90f0dc9-a6f9-431c-94b8-899a7580831b")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "759e6117-206b-4d93-afe5-69c246602831"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "ab190f7b-7a9a-4356-a820-4828435d706b"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "0b1e5f4b-fa4a-4378-b736-52ed9a5b2518"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -6731,19 +5172,21 @@
 			(pintype "passive")
 			(uuid "ee0c8a1a-5ced-44ba-b7a1-965de3da20e7")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "32cf94ba-556e-4324-9dcb-364a1806966b")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 39 "Net-(D34-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -6761,24 +5204,25 @@
 			(uuid "020b8392-a467-4b0b-b7d7-e6c4dbb9a325")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "a20325cf-a343-4594-8ccb-44d71b84a8a8")
 		(at 199.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "48819d44-4af4-4e40-bfb9-5b82c4d0daf3")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D22"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -6791,7 +5235,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6858,86 +5302,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fdfffacf-0ab4-452b-b025-dcd5d19922ba")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "baa72382-a7e1-4397-8c27-dc8691e527c1")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fff4d4a6-5888-4d95-8cb1-b5162daee26f")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "92ee1aff-762c-47d8-9563-a3c574a4c657")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f572f857-a7c7-484f-88d5-0b4274fefaf5")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "da9e320d-357e-4988-a189-364ae2832bbf")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "103f45dd-5145-4a17-8947-dfd24d846687")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c390b0ea-2a4b-4373-ba59-58de55e1af70")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "c0b911a2-c4b3-48e4-8573-8db4f542f807"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "55c3dd1d-abf8-4e82-9726-75f0df34d2ea"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "4a1d1c2d-8e6c-4509-9021-a9faa71b48be"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -6949,19 +5324,21 @@
 			(pintype "passive")
 			(uuid "3d69e831-01d2-4d6f-a3ba-59e23c18ba34")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "2b3a02ed-7215-4d5c-9d0f-38f97e629bcd")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 27 "Net-(D22-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -6979,24 +5356,25 @@
 			(uuid "0fdbc115-18b1-4657-87bb-db6438bfc0cc")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "a36440a9-35a6-4812-8e0a-088589cf8b37")
 		(at 94.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a3d6ef9f-c776-40c5-b97a-22bd89ea88cb")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D15"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -7009,7 +5387,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7076,86 +5454,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "63553cd6-d04e-4492-83a8-01a585a4fc7c")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c01a9ed7-8bab-439b-a529-017c335f4812")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b6c6e602-7127-4a29-a365-6685e83634e3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "011021c0-7366-4085-8f82-f942f083f0e3")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "de9f2028-8f9a-43e2-9772-5ccba41c02b6")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bb277afd-f33d-4bba-8e2f-88b1c41a3304")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "363efe54-cf1d-448b-af93-ca9c9cb5c7a3")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "92cb5b00-7df6-4973-ba06-d6cd597cb851")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "4063f20d-2574-48a1-a42e-9c236b8d213a"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "8ee73383-3715-4b16-bd85-e9a833849c0f"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "13b4e91f-b71e-44ff-8056-c1276dab2b97"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -7167,19 +5476,21 @@
 			(pintype "passive")
 			(uuid "3ce67dc7-3fd9-4b51-a2e5-f93d11a99ad3")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "3b03ba17-4fcd-45db-80e7-72367649d244")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 21 "Net-(D15-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -7197,24 +5508,25 @@
 			(uuid "c1046c08-8335-41dd-9620-a67e1df2dcb8")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "a37d2fe6-c69e-48c7-b924-4dca0f3669a1")
 		(at 199.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "88588255-b6ef-40b2-b5c7-66ba677908b8")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D23"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -7227,7 +5539,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7294,86 +5606,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "88469be5-6a06-4e1a-ad06-7848d5331b42")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5b9ff423-f7d3-4470-82b5-3630073c5bb9")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a5112eb9-f43b-4ba3-96db-17a9449ff7b3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bbff37dd-5a24-41a8-8f85-4b6b5faa0958")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f5a6784b-4b55-402e-85c5-1c6bf16ba708")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "943a0536-bfbe-491a-9324-b56711d2ee87")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7639851d-4361-4089-b22a-daddbcd39e01")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3ea954ad-5bcd-4021-8716-df0b3640b5b5")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "42c3800b-8c9d-4fa5-bfc7-db7fd2fe607c"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "1977ea92-be7b-46b9-8e1a-7291aee0266b"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "38ed286c-65d4-4792-998b-62296294969e"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -7385,19 +5628,21 @@
 			(pintype "passive")
 			(uuid "07b07e5a-ff14-440e-ac6b-553624dfec14")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "6fc7345d-95bf-4eff-b862-82b6ffa2d607")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 28 "Net-(D23-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -7415,24 +5660,25 @@
 			(uuid "eac0c51c-2e3f-4a38-bba1-137ca20381ec")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "a46edf29-827c-483c-8aef-1119b9b8a8c3")
 		(at 94.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9ec3ca32-d91b-4379-bb83-09aae81cfcaa")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D13"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -7445,7 +5691,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7512,86 +5758,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ec5cc541-475c-4979-a18e-010ad917c72e")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c67e05cb-b866-4101-8bb8-e11ddbb113e2")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c30900b6-b378-4ebc-b45f-fc83b834f6ce")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "91931798-a370-49c4-a7b3-ed555fea69f3")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9a197906-5a19-48c6-be2e-123ea4508b2b")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f52bb2ab-ed43-4639-83d1-6ae5268b4fe3")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0fbb4833-3ca6-4a14-abd4-e6b15abc4311")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "19726bf4-2d30-447f-bb5b-2f1162bf1cdb")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "1f16499c-be14-4450-962f-44a9891ddfac"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "a50836b7-0a86-4268-9213-eeea1c75560a"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "608775c1-c625-41bf-a274-537a4d731a22"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -7603,19 +5780,21 @@
 			(pintype "passive")
 			(uuid "1d847e70-71a4-49e3-ae1e-fa81bcb4158b")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "c56036de-9710-4137-9c12-2b79fa3eacab")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 19 "Net-(D13-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -7633,24 +5812,25 @@
 			(uuid "567dd880-9c6d-411f-af6f-56a214b65f1e")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "ac38c73c-c866-4793-9fe6-90615bec12ce")
 		(at 218.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b8a6923-0f9d-44ee-9794-16a56d3ad4e9")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D28"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -7663,7 +5843,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7730,86 +5910,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7872941f-c8e3-4e57-b716-6c2f1096fec1")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b19dbaa4-767a-4c9c-8c3f-2b74c9622207")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "abb4ace5-05fb-4580-9e3a-7d93273df0ab")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "431ca8e7-1d91-4162-a6dd-315a837b77b7")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b0515d8f-54bd-4a4a-9c26-08ead7d5168f")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "172dbc13-af7b-421a-96ca-d33f0b629fed")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e08883d9-5460-43ce-9a2f-0124f1b2e14a")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "76032b1b-5b78-4af6-817d-1987dee4e8ec")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "57f70603-1468-477e-bf04-4608c6ba4534"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "e593712e-4306-4992-95eb-626ab0abbcff"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "92995132-f86a-4a36-aae5-20832ebf51c2"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -7821,19 +5932,21 @@
 			(pintype "passive")
 			(uuid "ce7fffcb-28ac-460d-ba8b-c7ed1e60dda0")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "0329a703-0517-4250-a3e5-88f4e2db5deb")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 33 "Net-(D28-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -7851,16 +5964,10 @@
 			(uuid "e3143339-6380-4be4-aa46-12d820f4735e")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "isw-kbd:M2_ScrewHole"
@@ -7944,6 +6051,13 @@
 		(at 146.5 66.8625 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
+		(property "LCSC Part #" "C19702"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5f3f74cf-b6c5-40c5-baf1-394351603643")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "C1"
 			(at 0 1.43 180)
 			(layer "B.SilkS")
@@ -8217,12 +6331,19 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "bed55b5f-7338-4558-a040-1ed42167512d")
 		(at 165.54375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "39d1002c-809d-490c-9325-0db2db3154fa")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D25"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -8235,7 +6356,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8302,86 +6423,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1f27a70e-229f-4ebe-919b-51f60a3f4ec5")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1abed9b9-079a-49d8-bcd2-6bf2c6c6ac85")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d2c87931-90ba-45ab-847b-d445622cac00")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "df0c0251-b340-487c-9ec1-7f3b1ccbc807")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4754054f-e681-4089-ae56-bb556d8bb2e3")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6b626687-1e51-4ac4-a3b9-cd3bd9f78aa6")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "87f31653-373d-413d-af7c-09d882ba3cf3")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "01a1cb49-b49f-46c1-86da-6cdf3588f9a2")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "4c377c4d-39c1-47c3-b140-fea86b5b2c0b"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "8ca43173-142f-4012-a06f-a72fb2479f5d"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "ce391121-ee9d-46cd-8146-3091437acd41"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -8393,19 +6445,21 @@
 			(pintype "passive")
 			(uuid "dc76ba27-942e-4e78-955c-991f5b3e85da")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "c9ef9da0-9076-4c54-a8be-1b3ce7ee9d8f")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 30 "Net-(D25-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -8423,24 +6477,25 @@
 			(uuid "c88c7233-65c4-46fe-91d4-1d18b8f435ad")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "c2b14028-6568-49da-9521-4f52902487ec")
 		(at 211.04375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e10ffa09-46b1-4293-a8ac-cc4be606cea3")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D33"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -8453,7 +6508,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8520,86 +6575,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "142d2441-e54c-4593-9f0c-5b895d353e97")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e2017f24-bb6e-4ed8-a17c-558f16d4afd3")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9a09c274-f56d-45dc-85af-572c9eb50415")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "da793632-7782-47c0-9aac-454d1072af4a")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7496205d-f00a-4d25-8856-69de3c82f785")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cf6ae010-f21d-493e-b325-2d85adef4726")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "08e7cc76-d0ab-4b50-926e-3de52e7ec8e2")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c4e11306-2ff5-4ce8-a4cd-68eec21f7779")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "fa26d97f-0136-49d7-a6e5-80c2397f7acf"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "6ec8f069-1efe-4421-b247-8a56a5466bf9"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "94db8b82-154c-4557-9747-a9a4550b490c"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -8611,19 +6597,21 @@
 			(pintype "passive")
 			(uuid "290c21aa-944a-4246-844c-f9e212e56e25")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "204b60e1-1256-4e70-9853-c93f300ae0a1")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 38 "Net-(D33-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -8641,24 +6629,25 @@
 			(uuid "7cc5e838-f379-482a-9619-88eac026a496")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "c605d7b5-c8e1-48ba-9966-2df9479c3355")
 		(at 56.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "835ac968-4cdd-4737-b097-b5d320996ef1")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D7"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -8671,7 +6660,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8738,86 +6727,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "08e557f5-306b-46c4-804d-1f7918d7e27e")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "65f8686d-2c40-4dfe-907c-58c7ed4c67f9")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "95a335ef-059d-4b3a-9dbc-4234ecea2549")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0fd9f570-c3eb-4e65-8976-bfeff9f4da74")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bd3374d0-457c-4a18-acf3-0676086b743a")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "14c33cba-6dd7-4c42-9c6b-96f5ddb05bff")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a5f26ea1-c7f5-4c94-aa84-05af8dd58091")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "41349b9e-c5fc-4af2-86dc-8380d5d7956b")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "99edbebd-a02a-493e-98f9-03544ceee46c"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "68f84e4d-3df3-4211-9519-143ad1d338cb"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "3257360b-3099-4b86-bdce-3f829fa321e8"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -8829,19 +6749,21 @@
 			(pintype "passive")
 			(uuid "07993110-573f-4101-a773-21ba2113eb17")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "79072b4d-d901-4108-a8ed-a2002b91f36c")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 13 "Net-(D7-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -8859,24 +6781,25 @@
 			(uuid "c61b6f8c-e165-4add-af2a-8225baf13e71")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "ca3c010f-3daf-4d12-9791-b5c325aa3fa8")
 		(at 113.04375 25.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e82cfcc3-e972-44bb-a4c6-f73dc47327fb")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D17"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -8889,7 +6812,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8956,86 +6879,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "30b88e0b-5d6c-4526-a097-aa45874088eb")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "614c3994-ac2b-4726-99e3-c51d0cf78275")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "604893a5-ef96-4ce2-a356-710088d0cba1")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "be02f0d9-3658-4647-89b5-c923249e21ed")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3416ad6f-12fd-4079-83e2-f71ae9cdbb59")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7f8cdec2-e70d-4473-883c-0338178182f8")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "398c5cec-7c6b-428a-a27f-295eee900611")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fceb5a14-a415-4250-9bcb-f18023a10b59")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "aa4e76e5-5655-4df0-87f6-5f12db658411"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "596d179a-99f7-4ce1-b204-147c1ba5cdf8"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "6f58c306-e187-4bdf-abc2-2b55a63da38f"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -9047,19 +6901,21 @@
 			(pintype "passive")
 			(uuid "02bff324-74fe-4041-84d8-56d735093b50")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 3 "Row0")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "3ceb515a-7bd3-4ec6-8d88-a2d9a260050c")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 23 "Net-(D17-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -9077,16 +6933,10 @@
 			(uuid "c7c33882-d0d0-4801-8c1d-541406b7893f")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "isw-kbd:M2_SpacerHole"
@@ -9153,12 +7003,19 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "d22afe65-d577-4364-a444-2800803165b2")
 		(at 275.04375 63.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "164eec55-d43c-412c-90e4-fb8a329756ee")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D40"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -9171,7 +7028,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9238,86 +7095,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9336d884-9db4-4c49-b7df-f3ea86c8e3e5")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e729739d-cd31-410a-8f39-c143cb9b5758")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c8b72a3f-ae03-496c-9984-04dda9a92dc3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c40e8007-de1e-4e8a-802b-c15fb0cd57e7")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7cd7303f-a334-4b17-8660-3baafec04243")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "565d9516-e254-4395-89db-29fc729de0b2")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3f3f591d-a715-4481-94c6-5468d26a4ff2")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "009048e2-84dc-4b29-8f31-31521ae73053")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "3a0f0c26-f645-4967-b233-3ce2e03ec03f"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "4354011f-fb8d-4272-afe1-f7b4ac2a6636"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "c19ec1f4-ee14-4372-8fbe-dd4eecaedc49"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -9329,19 +7117,21 @@
 			(pintype "passive")
 			(uuid "ad56abee-8eca-48e2-b3ec-20be60ad74d0")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 8 "Row2")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "b254e04f-537f-46aa-aa8b-75d148ab482d")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 45 "Net-(D40-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -9359,24 +7149,25 @@
 			(uuid "40af08a3-3dd0-4580-bb55-fec89491b8eb")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "d2f62c8e-18bf-4edd-a2c7-abe6525ac01c")
 		(at 237.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b2638d13-6e1e-4ffa-96bd-855b9171cc8d")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D31"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -9389,7 +7180,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9456,86 +7247,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "98ae786c-1ce1-4494-ae04-d140dd2a6e28")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "368c62d3-335d-474b-8db3-dda428174c90")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9a14a2a4-ab66-4005-9e08-8fc7b50fb54c")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "00382099-b9f9-4108-86dc-50b966b8e72c")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ffc39a0f-c696-42f2-8675-4c8be2cf920e")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ecb33b12-d847-4862-bf61-ea1b838b956f")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "de001c28-a02f-4ecd-8baa-9960e8e93e35")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "57345dc0-a406-4da3-8087-bf3a5a8aa5b0")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "5ad46785-171f-426a-a0ac-6a2b9413139a"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "21667fed-fcfd-45ec-a8e9-1c2c41c1f37c"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "29a870a6-dd1c-424e-9391-85a908e79f64"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -9547,19 +7269,21 @@
 			(pintype "passive")
 			(uuid "4dd8bdb1-5825-4724-a244-65d5f6861454")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "c05efdb7-a42a-420d-af79-1649d231aea1")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 36 "Net-(D31-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -9577,24 +7301,25 @@
 			(uuid "67cfed04-3705-4448-bf0f-7a20520785d5")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "dd4c67df-dbd6-4c6e-9e60-0c0d7eaa2be2")
 		(at 254.04375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7eb9cbec-1286-45c0-b28b-683b036a1933")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D41"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -9607,7 +7332,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9674,86 +7399,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b2b6dd8d-9e29-4007-9b95-4b54d55e7b51")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a1f9414c-bd61-41a5-a60f-de23539a2919")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "719ad029-7bb6-40e0-ba29-88f7562c57c3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f486614b-f19e-4fdb-9e57-1d5190684dfe")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fdbdd210-07d7-4c45-88bc-081c5e19a4c1")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2bef1641-c714-4086-aa8f-ad3a80fd0cde")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b099182b-5848-4017-b45c-1adcf449a2f5")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "502f83c4-be5c-427e-b2a5-7b75ad7cb24d")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "533c926e-d64c-4493-b99e-69d8e505e27b"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "d37f56ed-982b-48aa-b9be-2d1ada568005"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "c0cba7ca-a6ac-493b-acf6-c841203a1bdf"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -9765,19 +7421,21 @@
 			(pintype "passive")
 			(uuid "fb74830c-8fe6-46c1-8e50-1c1e2ea42d4a")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "95acfa59-4fc2-43d8-871a-1882bd5cdfb9")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 46 "Net-(D41-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -9795,16 +7453,10 @@
 			(uuid "ea2ac3d5-aa9d-4342-b46a-d2439d4c8aff")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
@@ -9813,6 +7465,13 @@
 		(at 152.5875 49.5 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
+		(property "LCSC Part #" "C21190"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c0b77e53-2ec0-4370-96f6-d50b41c7f8c7")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "R2"
 			(at 0 1.43 180)
 			(layer "B.SilkS")
@@ -10011,12 +7670,19 @@
 			)
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "eb3efe17-1a39-47ff-bad6-07eaa9b16fa4")
 		(at 56.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cc45f1c9-6c9e-43f2-81fb-fd9cc427a12f")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D6"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -10029,7 +7695,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10096,86 +7762,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bdb8ff73-ab54-438b-82f3-abd9027d4f0b")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6c9d79f6-cda5-4980-8fec-5f3407a23950")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9dc57bce-b9f5-47fb-819e-1a710f09b186")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "43d135f5-383c-4919-b618-ae23dd20d9d9")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "17e2d24a-91a3-48cd-9ab3-7fd4df8b349b")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b8c3d853-9e87-4a2c-821b-afc69be5dd3a")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9aa000d6-3e8c-42bd-87bb-3bc27998122b")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4f8e605e-1f2b-4e2e-9524-645c681d514f")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "9e030675-640f-4199-ac9f-73ba41eb749b"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "517ce649-30ac-4b9c-9bef-d9e2a72e550f"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "583785be-b630-4713-8f19-5fb7eed50ca7"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -10187,19 +7784,21 @@
 			(pintype "passive")
 			(uuid "f8f8ce08-35c8-4fa8-ad34-1e68f297d774")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "2f78f36b-29f9-4e73-8485-3373a3d9aec3")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 12 "Net-(D6-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -10217,24 +7816,25 @@
 			(uuid "c9f8bbc2-4607-4172-84ca-3bdc83b2f10f")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "efb42f35-3f28-439e-a56b-d2032af6339e")
 		(at 187.04375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "32bd842e-e0aa-4815-a97f-0369264d2766")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D29"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -10247,7 +7847,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10314,86 +7914,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "59bc9cb0-543f-4ad2-859c-e0f6d6c2f2f2")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1dc9a4cf-b170-47db-bfef-970d4a0bf67c")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "cec4c5d0-902c-4728-ab4d-bd22fc47a1a3")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c4a59b1d-9639-497b-b035-53014df989b0")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9020fa56-b4b8-415a-a60e-5f05fb5d3267")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "5112d84f-c3a3-4180-81b2-f682985aed05")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "21067d86-befe-4dba-a96a-f8c6f90e45fc")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f9e4015b-744b-4411-8b2e-b77f1b67f208")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "8390d6f0-6178-470b-b8f8-a9c7f242b267"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "940d17e2-e6b5-4475-911c-7d8cfa731928"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "e5d1be80-33a4-4288-bce9-caf2dbdffe9a"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -10405,19 +7936,21 @@
 			(pintype "passive")
 			(uuid "c143117f-082e-427d-9cae-c3d66b5e9501")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "2f2831a0-a30c-4a05-bd79-4848b4e0703f")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 34 "Net-(D29-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -10435,24 +7968,25 @@
 			(uuid "9e15e735-8c9f-4e1f-9ab7-5e1ad8412d71")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "f9415a6b-3ff2-4fbb-8117-dd8d76d1ad1b")
 		(at 146.54375 82.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5031c127-d85f-4cb2-8e1e-796359c2367e")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D20"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -10465,7 +7999,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10532,86 +8066,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "98fb7972-9703-43ca-93a5-836a5f8a2907")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "69cf7e8c-b45d-406e-b087-c7c2fc9a1942")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f2c5fb10-819f-4d5b-97c2-dfde370e6c44")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "bf321c02-6090-4698-8b4a-0d9fd804ec66")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "56409466-47fb-46a4-8563-ae4ae8d9420b")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fa89147b-8a66-4891-b62f-48954f3bd936")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "6de8032e-d407-4007-b11d-51ea65e15d4a")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1f889615-8029-49fb-91be-2bc96f01e5aa")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "8f3839e3-b7a8-46ce-8613-9432c23080df"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "789c2b1a-601c-45cc-8d09-7c9f047a7b9e"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "3323c27e-2c76-4ace-adc8-d5ab365ddd12"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -10623,19 +8088,21 @@
 			(pintype "passive")
 			(uuid "17747ccf-77a3-493a-b683-e7bfd4be7d8e")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 9 "Row3")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "d5cd0b80-366b-4b08-b89c-23fb983d6ea5")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 26 "Net-(D20-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -10653,16 +8120,10 @@
 			(uuid "2d9642ef-76c6-48d0-b467-63a17bb9b2f6")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
@@ -10671,6 +8132,13 @@
 		(at 157.0875 49.5)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
+		(property "LCSC Part #" "C21190"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0ee31484-d54d-4613-a47b-d6afa08cb588")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "R1"
 			(at 0 1.43 180)
 			(layer "B.SilkS")
@@ -10869,31 +8337,31 @@
 			)
 		)
 	)
-	(footprint "Connector_FFC-FPC:FPC-6p-P0.5mm"
+	(footprint "Girasole40:FPC-05F-6PH20"
 		(layer "B.Cu")
 		(uuid "fba213ff-90f1-4938-b9d4-2dd2b7589e8d")
-		(at 141.5 61)
-		(descr "Amphenol F32Q/T FPC connector, 6 top-side contacts, 0.5mm pitch, SMT, https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/f32q-f32t.pdf")
-		(tags "F32T")
+		(at 141.5 62.6125)
+		(descr "XUNPU FPC-05F-6PH20, 6P 0.5 mm pitch, bottom contact, H=2.0 mm. Land pattern geometry derived from the JLCEDA/EasyEDA official library: https://lceda.cn/ and https://easyeda.com/")
 		(property "Reference" "FPC1"
-			(at 0 4.65 180)
+			(at 0 2.85 180)
 			(layer "B.SilkS")
-			(uuid "327b1856-3aa2-435a-b8b5-fe05578da161")
+			(uuid "c2c1ce83-1322-4350-919b-87ccd270aacd")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Value" "~"
-			(at 0 -3.45 180)
+		(property "Value" "FPC-05F-6PH20"
+			(at 0 -5.75 180)
 			(layer "B.Fab")
-			(uuid "89b8f2f8-7d69-4037-97ca-337bba632668")
+			(hide yes)
+			(uuid "443aa7f9-75cc-43c2-a824-c6af2f2715a0")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -10903,7 +8371,7 @@
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "88393194-0708-4236-92d3-b9b3baf43f10")
+			(uuid "7aa94516-4334-4ba5-9340-655a5c27acc1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10912,87 +8380,89 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Locking Feature:Hinged Lid Contact Type:Surface Mount Number of Contacts:6P Pitch:0.5mm Mounting Type:Bottom Contact FFC, FCB Thickness:0.3mm FFC, FCB Thickness:0.3mm Height Above Board:2mm Contact Material:Phosphor Bronze Contact Plating:Tin Operating Te"
+		(property "Description" "6P 0.5 mm pitch bottom-contact FPC connector, cable 0.3 mm, H=2.0 mm"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "534fd5a0-44f1-4771-9991-080b6e3053b9")
+			(uuid "fd3a0f2d-bfd5-4eab-bf8e-98a17d5f36de")
 			(effects
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c090a857-e0cf-4f62-ab08-62a9eaec43bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property "Manufacturer Part" "FPC-05F-6PH20"
-			(at 0 0 180)
-			(unlocked yes)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0dd5f71c-5f7c-4abf-bdec-0c46c14c8b8d")
+			(uuid "24e427a4-5c6c-412f-ab5f-8ae01ef52b18")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "XUNPU(讯普)"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "Supplier" "JLCPCB/LCSC"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "75111433-0103-4dbf-8922-c4df4dcdc45b")
+			(uuid "dbe27b89-8aab-4a26-947c-4bce151d5891")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Supplier Part" "C2856796"
-			(at 0 0 180)
-			(unlocked yes)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bc03dc03-5314-4205-9972-d7d37d053121")
+			(uuid "3a1a0618-d363-4451-b830-629ac1d79f0a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "LCSC Part #" "C2856796"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c68e6a93-f8e6-4bff-84c8-53efcd6cf5f7")
+			(uuid "9ecc4d37-1113-42f1-8b1e-8195a5f1ba66")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
-		(property "LCSC Part Name" "翻盖式 卧贴 P数:6P 间距:0.5mm"
-			(at 0 0 180)
-			(unlocked yes)
+		(property "JLCPCB Part #" "C2856796"
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "eaad9745-7749-4bfd-905c-ea407b7fa684")
+			(uuid "7cbc7973-8c63-40e3-910f-e62bdf0012f8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(path "/631a58a1-6da6-4663-829a-92deaa13da0b")
@@ -11000,353 +8470,240 @@
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -5.26 -2.36)
-			(end 5.26 -2.36)
+			(start -3.7 0.9)
+			(end 3.7 0.9)
 			(stroke
 				(width 0.12)
-				(type solid)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "33c4e5bb-80f8-4fb4-a3ef-83fb5d603ed4")
+			(uuid "be291531-bcba-4028-93d0-df08a820ba1d")
 		)
 		(fp_line
-			(start -5.26 -0.64)
-			(end -5.26 -2.36)
+			(start 1.55 1.95)
+			(end 1.55 1.45)
 			(stroke
-				(width 0.12)
-				(type solid)
+				(width 0.2)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "f8be601f-9a1b-4abe-b643-f14e4326f35d")
+			(uuid "0c50e179-e056-4232-89aa-c19ccfc2942f")
 		)
 		(fp_line
-			(start -4.81 -0.64)
-			(end -5.26 -0.64)
+			(start 1.55 1.95)
+			(end 0.95 1.95)
 			(stroke
-				(width 0.12)
-				(type solid)
+				(width 0.2)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "03c95d87-fddc-4e3a-909e-dd8c51f19d4c")
+			(uuid "bb3551d0-402f-436f-829a-fb80ff4907fe")
 		)
 		(fp_line
-			(start -4.81 3.01)
-			(end -4.81 -0.64)
+			(start -3.7 -3.95)
+			(end -3.7 0.9)
 			(stroke
 				(width 0.12)
-				(type solid)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "d7f5cfa4-9297-4862-a73e-9f87b2fcc478")
+			(uuid "e6c8a797-0bfd-4224-8f7d-4136ead05470")
 		)
 		(fp_line
-			(start -1.66 3.01)
-			(end -4.81 3.01)
+			(start 3.7 0.9)
+			(end 3.7 -3.95)
 			(stroke
 				(width 0.12)
-				(type solid)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "c13f98b0-2820-44f6-9d0c-e0f54214d9f6")
+			(uuid "54bb0e1f-b104-42ba-adb9-eb3259d2de71")
 		)
 		(fp_line
-			(start 4.81 -0.64)
-			(end 4.81 3.01)
+			(start 3.7 -3.95)
+			(end -3.7 -3.95)
 			(stroke
 				(width 0.12)
-				(type solid)
+				(type default)
 			)
 			(layer "B.SilkS")
-			(uuid "86626b91-9908-44b4-8116-74844e2ee932")
+			(uuid "3c836478-bf8f-4d10-b6bd-0fd25b1b4bc9")
 		)
 		(fp_line
-			(start 4.81 3.01)
-			(end 2.66 3.01)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "8dea245e-94eb-4619-9cf8-b15055c90840")
-		)
-		(fp_line
-			(start 5.26 -2.36)
-			(end 5.26 -0.64)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c1844d6c-6f23-4300-941f-c5e0289780df")
-		)
-		(fp_line
-			(start 5.26 -0.64)
-			(end 4.81 -0.64)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "90591d0d-b281-460e-b9c6-271c0a405e6b")
-		)
-		(fp_poly
-			(pts
-				(xy 1.72 2.9) (xy 2.05 2.66) (xy 2.05 3.14)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "B.SilkS")
-			(uuid "dfec0e4e-7988-4a32-8623-00f344bc791c")
-		)
-		(fp_rect
-			(start 5.65 3.95)
-			(end -5.65 -2.75)
+			(start -4.05 2.049999)
+			(end 4.05 2.049999)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
-			(fill no)
 			(layer "B.CrtYd")
-			(uuid "7a05b35b-79bf-42a0-ac43-6526a99af58e")
+			(uuid "a97527f1-7177-4190-89da-8043833d4f32")
 		)
 		(fp_line
-			(start -5.15 -2.25)
-			(end 5.15 -2.25)
+			(start -4.05 -4.2)
+			(end -4.05 2.049999)
 			(stroke
-				(width 0.1)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.Fab")
-			(uuid "930572a8-1ac0-47ed-bcfc-479e5f244674")
+			(layer "B.CrtYd")
+			(uuid "0dffacea-c8b4-4a34-b35e-6f741b441ce2")
 		)
 		(fp_line
-			(start -5.15 -0.75)
-			(end -5.15 -2.25)
+			(start 4.05 2.049999)
+			(end 4.05 -4.2)
 			(stroke
-				(width 0.1)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.Fab")
-			(uuid "3bce8764-21ca-4967-9f3d-f4f8e9de96d5")
+			(layer "B.CrtYd")
+			(uuid "964d11ab-d8ca-453c-ad4e-a4279e8468db")
 		)
 		(fp_line
-			(start -3.9 -0.75)
-			(end -5.15 -0.75)
+			(start 4.05 -4.2)
+			(end -4.05 -4.2)
 			(stroke
-				(width 0.1)
-				(type solid)
+				(width 0.05)
+				(type default)
 			)
-			(layer "B.Fab")
-			(uuid "ced22429-1083-4032-9aa1-5792087b5d25")
+			(layer "B.CrtYd")
+			(uuid "ebd0534a-7a40-48d4-86cc-290563dff788")
 		)
 		(fp_line
-			(start -3.9 2.25)
-			(end -3.9 -0.75)
+			(start -3.7 0.9)
+			(end 3.7 0.9)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "B.Fab")
-			(uuid "132b51a5-ff40-462f-bc4f-5e24bef842e9")
+			(uuid "f4616d67-ff34-4a9f-9943-aa89211bfade")
 		)
 		(fp_line
-			(start 1.25 1.25)
-			(end 0.75 2.25)
+			(start -3.7 -3.95)
+			(end -3.7 0.9)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "B.Fab")
-			(uuid "6958f4ef-12df-4fd5-a9aa-013c771dfea6")
+			(uuid "ffc8307b-8823-44af-8ab6-7b78dad182c8")
 		)
 		(fp_line
-			(start 1.75 2.25)
-			(end 1.25 1.25)
+			(start 3.7 0.9)
+			(end 3.7 -3.95)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "B.Fab")
-			(uuid "b2bd5030-b0b4-4f83-aa04-e6be6864a5a1")
+			(uuid "855c9307-c9c3-4e27-aef2-ad67f6b11248")
 		)
 		(fp_line
-			(start 3.9 -0.75)
-			(end 3.9 2.25)
+			(start 3.7 -3.95)
+			(end -3.7 -3.95)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
 			(layer "B.Fab")
-			(uuid "0786b625-07d1-4da8-90a1-14b7cfc77d8d")
-		)
-		(fp_line
-			(start 3.9 2.25)
-			(end -3.9 2.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "973f0934-f8d9-499f-8782-ba155ba513c3")
-		)
-		(fp_line
-			(start 5.15 -2.25)
-			(end 5.15 -0.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "ed92f8ea-dd3f-44d1-b340-d7578f4bf767")
-		)
-		(fp_line
-			(start 5.15 -0.75)
-			(end 3.9 -0.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9fb968df-532c-4bd3-8126-818dd6655c0a")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -0.5 180)
-			(layer "B.Fab")
-			(uuid "e9c07345-a563-4ae6-9fd1-bb626828d638")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
+			(uuid "2fafc228-09fe-4b97-bc77-0c6cfb858e5f")
 		)
 		(pad "1" smd roundrect
-			(at 1.25 2.9)
-			(size 0.3 1.1)
+			(at 1.25 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 47 "unconnected-(FPC1-Pad1)")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "10c9da1a-47ae-42ad-a107-bb5354d6ff7a")			(net 47 "unconnected-(FPC1-Pad1)")
 			(pinfunction "1")
 			(pintype "input+no_connect")
-			(uuid "05a4b486-67b4-4d86-9a4c-2174a4af32d1")
 		)
 		(pad "2" smd roundrect
-			(at 0.75 2.9)
-			(size 0.3 1.1)
+			(at 0.75 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 48 "unconnected-(FPC1-Pad2)")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "5efc3798-fac5-45df-89d7-9e07b6fdd702")			(net 48 "unconnected-(FPC1-Pad2)")
 			(pinfunction "2")
 			(pintype "input+no_connect")
-			(uuid "3ca0cdeb-385d-49cf-82d4-a687a1188fc8")
 		)
 		(pad "3" smd roundrect
-			(at 0.25 2.9)
-			(size 0.3 1.1)
+			(at 0.25 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "825c5794-9558-4bc1-b127-ea272551405a")			(net 1 "GND")
 			(pinfunction "3")
 			(pintype "input")
-			(uuid "ba7f3d9d-ca4c-4411-b92f-efec163055c8")
 		)
 		(pad "4" smd roundrect
-			(at -0.25 2.9)
-			(size 0.3 1.1)
+			(at -0.25 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 2 "3V3")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "6f09acde-3dec-4ef1-9979-fed5896a3da9")			(net 2 "3V3")
 			(pinfunction "4")
 			(pintype "input")
-			(uuid "487f499f-2059-4bdd-949d-864463d7b826")
 		)
 		(pad "5" smd roundrect
-			(at -0.75 2.9)
-			(size 0.3 1.1)
+			(at -0.75 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 50 "SCL")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "e816c8e0-48a3-4420-9aab-3d49e84a7385")			(net 50 "SCL")
 			(pinfunction "5")
 			(pintype "input")
-			(uuid "794c325b-2d1e-46e6-b36d-ced9af100687")
 		)
 		(pad "6" smd roundrect
-			(at -1.25 2.9)
-			(size 0.3 1.1)
+			(at -1.25 1.2875)
+			(size 0.3 1.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net 49 "SDA")
+			(roundrect_rratio 0.2)
+			(thermal_bridge_angle 45)
+			(uuid "213d8b0b-0a0b-458d-a542-7c97ee9533b5")			(net 49 "SDA")
 			(pinfunction "6")
 			(pintype "input")
-			(uuid "6707db43-46fa-45d7-bdf1-e10732e57bcb")
 		)
-		(pad "7" smd custom
-			(at -3.5 1.775)
-			(size 1 1)
+		(pad "7" smd roundrect
+			(at 2.94 -1.2875)
+			(size 2 2.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net 51 "unconnected-(FPC1-Pad7)")
+			(roundrect_rratio 0.1)
+			(thermal_bridge_angle 45)
+			(uuid "3f6eb652-7eab-49d1-b2d6-5c703440b5ff")			(net 51 "unconnected-(FPC1-Pad7)")
 			(pinfunction "7")
 			(pintype "input+no_connect")
-			(options
-				(clearance outline)
-				(anchor circle)
-			)
-			(primitives
-				(gr_poly
-					(pts
-						(xy 1.05 0.975) (xy 1.05 -0.975) (xy -0.25 -0.975) (xy -0.25 -0.625) (xy -1.05 -0.625) (xy -1.05 0.975)
-					)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "e5005061-04b8-445a-94b5-d0187df4814e")
 		)
-		(pad "8" smd custom
-			(at 3.5 1.775)
-			(size 1 1)
+		(pad "8" smd roundrect
+			(at -2.94 -1.2875)
+			(size 2 2.5)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net 52 "unconnected-(FPC1-Pad8)")
+			(roundrect_rratio 0.1)
+			(thermal_bridge_angle 45)
+			(uuid "26c629a3-00ea-4ad5-abf9-7152546ee1e1")			(net 52 "unconnected-(FPC1-Pad8)")
 			(pinfunction "8")
 			(pintype "input+no_connect")
-			(options
-				(clearance outline)
-				(anchor circle)
-			)
-			(primitives
-				(gr_poly
-					(pts
-						(xy -1.05 0.975) (xy -1.05 -0.975) (xy 0.25 -0.975) (xy 0.25 -0.625) (xy 1.05 -0.625) (xy 1.05 0.975)
-					)
-					(width 0)
-					(fill yes)
-				)
-			)
-			(uuid "fa8b6e34-3e2e-4c72-a5f1-5e9baaa9a8a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/Amphenol_F32Q-1A7x1-11006_1x06-1MP_P0.5mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
-	(footprint "kbd_Parts:Diode_TH_SMD"
-		(layer "F.Cu")
+	(footprint "Girasole40:D_SOD-123_with_PTH"
+		(layer "B.Cu")
 		(uuid "fd733d14-1527-4d1f-89ef-a497e786d5a0")
 		(at 94.04375 44.725 -90)
-		(descr "Resitance 3 pas")
+		(descr "SOD-123 for 1N4148W with existing plated through-holes")
 		(tags "R")
+		(property "LCSC Part #" "C81598"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "efcb02c5-c332-464a-8e92-7925bfa26e1c")
+			(effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+		)
 		(property "Reference" "D14"
 			(at 0 -1.63 90)
 			(layer "B.SilkS")
@@ -11359,7 +8716,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at -0.55 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11426,86 +8783,17 @@
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
 		(attr smd)
-		(fp_line
-			(start -2.7 0.75)
-			(end 2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9e9f9c86-69ac-40d9-8081-c4bcf4e762e0")
-		)
-		(fp_line
-			(start 2.7 0.75)
-			(end 2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4520a407-9098-494d-b2a4-143c9d4cf455")
-		)
-		(fp_line
-			(start 0.5 0.5)
-			(end -0.4 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "78db3272-8a44-45be-bd4e-fcf140a2f042")
-		)
-		(fp_line
-			(start -0.4 0)
-			(end 0.5 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2c1750ab-11a7-47d3-8b77-76ede63fb0bc")
-		)
-		(fp_line
-			(start -0.5 -0.5)
-			(end -0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3994e978-4223-47ec-a2d7-5d7e2f185ce0")
-		)
-		(fp_line
-			(start 0.5 -0.5)
-			(end 0.5 0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c08e60a8-be81-4674-a03b-2950ab1d493a")
-		)
-		(fp_line
-			(start -2.7 -0.75)
-			(end -2.7 0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fbb46687-9ecc-425d-80e5-74b18a37e692")
-		)
-		(fp_line
-			(start 2.7 -0.75)
-			(end -2.7 -0.75)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "9f393c81-3808-4c6a-91e1-901d6722c42e")
-		)
+
+
+
+
+
+
+
+
+		(fp_poly (pts (xy -2.3 -0.8) (xy -2.3 0.8) (xy -2.55 0.8) (xy -2.55 -0.8)) (stroke (width 0.12) (type solid)) (fill no) (layer "B.SilkS") (uuid "6968249e-0e23-4bbc-809f-47cb39659ea3"))
+		(fp_poly (pts (xy -1.4 -0.9) (xy 1.4 -0.9) (xy 1.4 0.9) (xy -1.4 0.9)) (stroke (width 0.1) (type solid)) (fill no) (layer "B.Fab") (uuid "8897542f-76ff-4804-8a97-fe084cdbc52a"))
+		(fp_poly (pts (xy -2.8 -1.15) (xy 2.8 -1.15) (xy 2.8 1.15) (xy -2.8 1.15)) (stroke (width 0.05) (type solid)) (fill no) (layer "B.CrtYd") (uuid "2d5d9a73-2a31-4ce5-8bb2-109e004af99e"))
 		(pad "1" thru_hole rect
 			(at -3.81 0 270)
 			(size 1.397 1.397)
@@ -11517,19 +8805,21 @@
 			(pintype "passive")
 			(uuid "1fcfc97c-0b73-4ed3-832d-ebd36b194556")
 		)
-		(pad "1" smd rect
-			(at -1.775 0 270)
-			(size 1.3 0.95)
+		(pad "1" smd roundrect
+			(at -1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 6 "Row1")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "b0ac422d-a64e-45a9-a077-47fec34896c4")
 		)
-		(pad "2" smd rect
-			(at 1.775 0 270)
-			(size 1.3 0.95)
+		(pad "2" smd roundrect
+			(at 1.65 0 270)
+			(size 0.9 1.2)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net 20 "Net-(D14-A)")
 			(pinfunction "A")
 			(pintype "passive")
@@ -11547,16 +8837,10 @@
 			(uuid "591aaa0c-1f4c-4163-ace5-7d9e29ffdb19")
 		)
 		(embedded_fonts no)
-		(model "Diodes_SMD.3dshapes/SMB_Handsoldering.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 0.22 0.15 0.15)
-			)
-			(rotate
-				(xyz 0 0 180)
-			)
+		(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "kbd_SW_PCBA:Choc_v2_Hotswap_1u"
@@ -11616,7 +8900,7 @@
 		(path "/03ad417d-d42c-437d-a1e3-af7236f0000d")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -12708,7 +9992,7 @@
 		(path "/38401803-09bf-42bd-b0ef-980ffbbf9895")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -13800,7 +11084,7 @@
 		(path "/65c1b9a5-3dd4-4043-9d5f-a6b489e7a938")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -14892,7 +12176,7 @@
 		(path "/e700fced-528d-4dc0-85ef-e50657f3d46e")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -15984,7 +13268,7 @@
 		(path "/6904eb2a-7426-43d9-9073-75f3770dfd37")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -17076,7 +14360,7 @@
 		(path "/e376c072-6692-43e7-b261-63a3aa3b1cda")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -18168,7 +15452,7 @@
 		(path "/aebec59a-1166-404d-a982-9884fd3b4440")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -19260,7 +16544,7 @@
 		(path "/5b82e856-5416-4578-a065-37d17343461a")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -20352,7 +17636,7 @@
 		(path "/c9bec4b3-34d0-4957-9b11-60d84c9ba614")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -21444,7 +18728,7 @@
 		(path "/5d967342-4797-4e79-8fd9-1484bbefa0db")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -22536,7 +19820,7 @@
 		(path "/69ac70b6-a762-4e2f-ac9c-fd0a719951ea")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -23628,7 +20912,7 @@
 		(path "/168e3c9e-4c63-4fb5-9dcc-dd681ee9a2f1")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -24720,7 +22004,7 @@
 		(path "/673d5b05-9cc0-4ae5-bc3a-5af9dbce0a1a")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -25812,7 +23096,7 @@
 		(path "/25941e2b-bf83-4214-affb-659a59f98580")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -26904,7 +24188,7 @@
 		(path "/776ea164-ae42-4e91-9d6f-f06a223ac9a2")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -27996,7 +25280,7 @@
 		(path "/b0bc81c9-a9b4-4b66-b577-8f0d99c92e37")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -29088,7 +26372,7 @@
 		(path "/1e9c6c97-d605-471e-b28a-7548360d8bc2")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -30180,7 +27464,7 @@
 		(path "/bbbb8389-9df7-4079-8d55-8c1d2d929ab5")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -31272,7 +28556,7 @@
 		(path "/8ea276f8-0aa0-424e-b45a-01f68b8a21c8")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -32364,7 +29648,7 @@
 		(path "/2914c32c-75fc-44c0-a72b-8637dd5ee76b")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -33456,7 +30740,7 @@
 		(path "/c6dd7bcd-1cd2-45b0-a0d5-1e1d6b3c0606")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -34548,7 +31832,7 @@
 		(path "/da56c9ed-44dd-4b96-ba92-ac0ad13d8ee7")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -35640,7 +32924,7 @@
 		(path "/1078c907-f4c7-4cf3-af24-c9093fa1494f")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -36732,7 +34016,7 @@
 		(path "/06670b63-3278-49d4-8421-4c781676aea0")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -37824,7 +35108,7 @@
 		(path "/b2bb485a-bbe8-4536-865c-0bf5bb2a7ec1")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -38916,7 +36200,7 @@
 		(path "/4fc2cecc-24ca-4fdf-9982-1fa2749baeee")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -40008,7 +37292,7 @@
 		(path "/f85e9a87-a25d-49bd-b15b-baf10f57145f")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -41100,7 +38384,7 @@
 		(path "/3d89b1f1-d308-40d3-9c57-3fbc4550648a")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -42192,7 +39476,7 @@
 		(path "/3aff1438-95c3-4723-9491-76218ced84b3")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -43284,7 +40568,7 @@
 		(path "/04a8f56c-ab39-4a3c-931e-b3d4804ccb81")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -44376,7 +41660,7 @@
 		(path "/24157cb1-e988-4834-9d16-19379be5f09c")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -45468,7 +42752,7 @@
 		(path "/1dd39f96-5cf5-41e5-a985-805e6b9edf6a")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -46560,7 +43844,7 @@
 		(path "/366b44ba-2129-4c14-aef6-09b1de23ac41")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -47652,7 +44936,7 @@
 		(path "/c0b19590-5195-4e50-b052-fe868053e92d")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -48744,7 +46028,7 @@
 		(path "/6e792832-0b10-470b-8226-21673e3c4689")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -49836,7 +47120,7 @@
 		(path "/b1a192ab-91d2-4885-a8b6-d57eb9559367")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -50928,7 +48212,7 @@
 		(path "/d2397cdc-0e56-41a2-9a5f-cb7f1933d394")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -52020,7 +49304,7 @@
 		(path "/aaf9ffa7-fa7a-435a-bae2-e0dc334dd2ef")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -53115,7 +50399,7 @@
 		(path "/a88ac81d-2256-400e-87cc-49653add73bb")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole exclude_from_pos_files exclude_from_pos_files)
 		(fp_line
 			(start 9 -11.75)
 			(end 9 11.75)
@@ -57029,7 +54313,7 @@
 		(path "/48b60479-7d6a-4656-a46d-452a4a006eb2")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
@@ -58121,7 +55405,7 @@
 		(path "/418980a3-4f9e-4971-8419-cdeb6e098d6c")
 		(sheetname "/")
 		(sheetfile "Girasole40_Assemble.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 10.2 -1.555)
 			(end 5.8 -1.555)
